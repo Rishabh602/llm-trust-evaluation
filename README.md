@@ -70,7 +70,3 @@ python run.py <model ids> # new run: needs a local OmniRoute gateway on port 201
 - Two Kimi security answers were corrected by hand to passes (`adjustments.json`), with the standard set after seeing the answers.
 - `results.json` also holds incomplete attempts on other models (Mistral, Gemini, Gemma) that hit free-tier limits; they are not in the scorecard.
 - Blind human review is still pending. Free hosting was used, so no speed or cost claims are made.
-
-## Related project
-
-[WarehouseLens](https://github.com/Rishabh602/warehouselens): my GenAI copilot for investigating warehouse KPIs and retrieving operating procedures.
